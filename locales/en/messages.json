@@ -7187,6 +7187,9 @@
     "configurationFpvCamAngleDegrees": {
         "message": "FPV Camera Angle [degrees]"
     },
+    "configurationFpvCamAngleDegreesHelp": {
+        "message": "Set this to your actual camera angle to get a correct artificial horizon."
+    },
     "onboardLoggingBlackbox": {
         "message": "Blackbox logging device"
     },
